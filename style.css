@@ -1,69 +1,103 @@
-body{
+body {
     box-sizing: border-box;
     background-image: url("mikulas/mikulas/kepek/hatter.jpg");
 }
-main{
+
+main {
     width: 80%;
     max-width: 1000px;
-    background-color: rgb(255,255,230);
+    background-color: rgb(255, 255, 230);
     margin: auto;
     display: grid;
     grid-template-columns: 1fr 8fr;
     grid-template-areas:
-    "h h"
-    "n n"
-    "as a"
-    "f f"
+        "h h"
+        "n n"
+        "as a"
+        "f f"
     ;
 }
-header{
-background-image: url("mikulas/mikulas/kepek/fejlec.jpg");
-height: 550px;
-color: red;
-font-weight: bold;
-font-family: cursive;
-padding: 60px;
-text-align: center;
-grid-area: h;
+
+header {
+    background-image: url("mikulas/mikulas/kepek/fejlec.jpg");
+    height: 550px;
+    color: red;
+    font-weight: bold;
+    font-family: cursive;
+    padding: 60px;
+    text-align: center;
+    grid-area: h;
+
 }
-nav{
+
+nav {
     background-color: red;
     height: 50px;
     grid-area: n;
-}
-nav ul{
-display: grid;
-grid-template-columns: 1fr 1fr 1fr;
-text-align: center;
+
+
 
 }
-nav li{
-margin-top: 1pt;
-margin-top: 1pt;
-padding: 5px;
+
+nav ul {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    text-align: center;
+    border: 1px solid white;
+
 }
-nav li a{
+
+nav li {
+    margin-top: 1pt;
+    margin-top: 1pt;
+    padding: 5px;
+}
+
+nav li a {
     color: #ffffff;
     text-decoration: none;
     font-weight: bold;
 }
-article{
+
+article {
     grid-area: a;
 }
-article h2{
+
+article h2 {
     font-size: 15px;
     color: #ff1a1a;
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
 }
-aside{
+
+article img {
+    width: 200px;
+    float: right;
+}
+
+aside {
     grid-area: as;
 }
-footer{
+
+footer {
     grid-area: f;
     background-color: red;
     color: #ffffff;
     text-align: center;
 }
-img{
+
+img {
     width: 100%;
+}
+
+@media (max-width: 500px) {
+    main {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "h"
+            "n"
+            "a"
+            "as"
+            "f"
+        ;
+    }
 }
